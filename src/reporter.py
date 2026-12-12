@@ -21,7 +21,3 @@ class DataFrame:
         print('Доля пропусков:', format(df.isna().mean(axis=None), self.float_format))
 
 
-
-data = pd.read_csv("data/payments.csv")
-df = DataFrame()
-df.show_report(data)
